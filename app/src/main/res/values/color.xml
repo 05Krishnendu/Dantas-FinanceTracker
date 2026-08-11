@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Primary Blue Palette -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_variant">#1D4ED8</color>
+    <color name="primary_light">#DBEAFE</color>
+    <color name="primary_dark">#1E40AF</color>
+
+    <!-- Surface & Background -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Buttons -->
+    <color name="btn_save">#84C47A</color>
+    <color name="btn_save_text">#16A34A</color>
+    <color name="btn_cancel">#EF6B61</color>
+    <color name="btn_cancel_text">#DC2626</color>
+
+    <!-- Income / Expense -->
+    <color name="income_green">#16A34A</color>
+    <color name="income_green_light">#DCFCE7</color>
+    <color name="warning_orange">#F97316</color>
+    <color name="expense_red">#DC2626</color>
+    <color name="expense_red_light">#FEE2E2</color>
+
+    <!-- Progress / Charts -->
+    <color name="progress_track">#E2E8F0</color>
+
+    <!-- Divider -->
+    <color name="divider">#E2E8F0</color>
+
+    <!-- Legacy aliases (keep old names pointing to new colors) -->
+    <color name="light_red">@color/expense_red_light</color>
+    <color name="light_green">@color/income_green_light</color>
+    <color name="light_grey">#F1F5F9</color>
+    <color name="purple_500">@color/primary</color>
+    <color name="light_grey_blue">#DBEAFE</color>
+</resources>
